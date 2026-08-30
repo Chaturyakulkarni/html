@@ -1,0 +1,30 @@
+.skills-section {
+  background: var(--light);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.skill-item {
+  background: var(--white);
+  border: 2px solid var(--primary);
+  border-radius: 12px;
+  text-align: center;
+  padding: 30px 20px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.skill-item:hover {
+  transform: translateY(-8px);
+}
+
+.skill-item p {
+  color: var(--accent);
+  margin-top: 10px;
+}
